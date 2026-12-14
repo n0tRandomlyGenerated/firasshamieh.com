@@ -1,0 +1,46 @@
+<?php
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+
+class SiteTest extends TestCase
+{
+    public function test_hub_renders(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('Firas Shamieh')
+            ->assertSee('/dev');
+    }
+
+    public function test_dev_home_renders(): void
+    {
+        $this->get('/dev')
+            ->assertOk()
+            ->assertSee('Selected work')
+            ->assertSee('Awkword')
+            ->assertSee('3annak');
+    }
+
+    public function test_every_case_study_renders(): void
+    {
+        foreach (['voice-ordering', 'awkword', '3annak', 'rook'] as $slug) {
+            $this->get("/dev/work/{$slug}")->assertOk();
+        }
+    }
+
+    public function test_unknown_case_study_returns_404(): void
+    {
+        $this->get('/dev/work/does-not-exist')->assertNotFound();
+        $this->get('/dev/work/UPPERCASE')->assertNotFound();
+    }
+
+    public function test_case_study_page_shows_its_facts(): void
+    {
+        $this->get('/dev/work/voice-ordering')
+            ->assertOk()
+            ->assertSee('Turning Arabic speech into a cart')
+            ->assertSee('Seven scorers');
+    }
+}
