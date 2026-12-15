@@ -75,8 +75,32 @@
     "file": "assets/newsreader-vietnamese-wght-normal-Czsa-EzN.woff2",
     "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-vietnamese-wght-normal.woff2"
   },
+  "node_modules/@fontsource/anton/files/anton-latin-400-normal.woff": {
+    "file": "assets/anton-latin-400-normal-AUNGEG_V.woff",
+    "src": "node_modules/@fontsource/anton/files/anton-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2": {
+    "file": "assets/anton-latin-400-normal-Byf51wtH.woff2",
+    "src": "node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/anton/files/anton-latin-ext-400-normal.woff": {
+    "file": "assets/anton-latin-ext-400-normal-BMODBQc6.woff",
+    "src": "node_modules/@fontsource/anton/files/anton-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/anton/files/anton-latin-ext-400-normal.woff2": {
+    "file": "assets/anton-latin-ext-400-normal-SyiqE2Jt.woff2",
+    "src": "node_modules/@fontsource/anton/files/anton-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/anton/files/anton-vietnamese-400-normal.woff": {
+    "file": "assets/anton-vietnamese-400-normal-2FfR1wHA.woff",
+    "src": "node_modules/@fontsource/anton/files/anton-vietnamese-400-normal.woff"
+  },
+  "node_modules/@fontsource/anton/files/anton-vietnamese-400-normal.woff2": {
+    "file": "assets/anton-vietnamese-400-normal-CkBxLiRJ.woff2",
+    "src": "node_modules/@fontsource/anton/files/anton-vietnamese-400-normal.woff2"
+  },
   "resources/css/app.css": {
-    "file": "assets/app-ae0wnLqf.css",
+    "file": "assets/app-CpzZYt3C.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -85,12 +109,12 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-SdCGkU5V.js",
+    "file": "assets/app-BhQ1-cvq.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
     "css": [
-      "assets/app-JfcXw5kd.css"
+      "assets/app-CngKVm9Y.css"
     ],
     "assets": [
       "assets/newsreader-vietnamese-wght-normal-Czsa-EzN.woff2",
@@ -111,7 +135,13 @@
       "assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
       "assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
       "assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
-      "assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+      "assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "assets/anton-vietnamese-400-normal-CkBxLiRJ.woff2",
+      "assets/anton-vietnamese-400-normal-2FfR1wHA.woff",
+      "assets/anton-latin-ext-400-normal-SyiqE2Jt.woff2",
+      "assets/anton-latin-ext-400-normal-BMODBQc6.woff",
+      "assets/anton-latin-400-normal-Byf51wtH.woff2",
+      "assets/anton-latin-400-normal-AUNGEG_V.woff"
     ]
   }
 }

@@ -1,98 +1,118 @@
 <x-layouts.base
     title="Comedy — Firas Shamieh"
-    description="Stand-up from Beirut: three clips from the set, photos from the room, and the road so far."
-    theme="night"
+    description="Stand-up from Beirut: a few clips, some photos, and where the jokes have taken me so far."
+    theme="poster"
 >
-    <x-status-bar left="Firas Shamieh · Stand-up" state="On stage" right="Beirut" />
+    <x-status-bar left="Firas Shamieh · Stand-up" state="Between gigs" right="Beirut" />
 
     <header class="site-header">
         <a class="wordmark" href="/">Firas Shamieh</a>
         <nav class="nav">
             <a href="#clips">Clips</a>
-            <a href="#look">Look</a>
+            <a href="#photos">Photos</a>
             <a href="#shows">Shows</a>
-            <a href="#follow">Follow</a>
+            <a href="#instagram">Instagram</a>
         </nav>
     </header>
+
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+            </div>
+            <div class="ticker-group">
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+                <span>Firas Shamieh · Stand-up · Beirut ·</span>
+            </div>
+        </div>
+    </div>
 
     <main>
         <section class="comedy-hero">
             <div class="comedy-hero-copy">
                 <p class="label">02 — Comedy</p>
-                <h1 class="hero-title">
-                    <span class="line"><span class="w" style="--i:0">Jokes</span> <span class="w" style="--i:1">that</span></span>
-                    <span class="line"><span class="w" style="--i:2">have</span> <span class="w" style="--i:3">to</span></span>
-                    <span class="line"><span class="w" style="--i:4"><em>land.</em></span></span>
-                </h1>
-                <p class="lede">Stand-up from Beirut. Three clips from the set, a look at the room, and the road so far.</p>
+                <h1 class="poster-title">I do<br /><span>stand-up.</span></h1>
+                <p class="lede">I write software for a living; stand-up is the part I chose. Below are a few clips, some photos, and where the jokes have taken me so far.</p>
                 <div class="hero-meta">
                     <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram ↗</a>
                     <a href="mailto:firas.shamieh@gmail.com">Email</a>
                 </div>
             </div>
 
-            <figure class="comedy-hero-photo">
+            <figure class="polaroid hero-polaroid">
                 <img src="/media/comedy/hero-bw.webp" width="1080" height="1350"
                      alt="Firas Shamieh on stage at a microphone, black and white">
+                <figcaption>Beirut</figcaption>
             </figure>
         </section>
 
         <section class="section" id="clips">
-            <p class="label">01 — The clips</p>
+            <p class="label">01 — Clips</p>
             <div class="clip-shelf">
 
-                <a class="clip" href="https://www.instagram.com/p/DMsh1LfoT8S/" target="_blank" rel="noopener">
+                <a class="clip polaroid tilt-a" href="https://www.instagram.com/p/DMsh1LfoT8S/" target="_blank" rel="noopener">
                     <span class="clip-thumb">
                         <img src="/media/comedy/clip-DMsh1LfoT8S.jpg" width="480" height="853" loading="lazy"
                              alt="Firas Shamieh on stage at a microphone">
                     </span>
-                    <span class="clip-body">
+                    <span class="clip-caption">
                         <span class="clip-no">01</span>
-                        <span class="clip-title" lang="ar">دينصورات</span>
-                        <span class="clip-sub">Dinosaurs</span>
+                        <span class="clip-name">Dinosaurs</span>
+                        <span class="clip-cta">Watch ↗</span>
                     </span>
                 </a>
 
-                <a class="clip" href="https://www.instagram.com/p/DKhfunJi_uh/" target="_blank" rel="noopener">
+                <a class="clip polaroid tilt-b" href="https://www.instagram.com/p/DKhfunJi_uh/" target="_blank" rel="noopener">
                     <span class="clip-thumb">
                         <img src="/media/comedy/clip-DKhfunJi_uh.jpg" width="480" height="853" loading="lazy"
                              alt="Firas Shamieh on stage, mid-story">
                     </span>
-                    <span class="clip-body">
+                    <span class="clip-caption">
                         <span class="clip-no">02</span>
-                        <span class="clip-title" lang="ar">شعب عنيد</span>
-                        <span class="clip-sub">Stubborn people</span>
+                        <span class="clip-name">Stubborn people</span>
+                        <span class="clip-cta">Watch ↗</span>
                     </span>
                 </a>
 
-                <a class="clip" href="https://www.instagram.com/p/CJF9l0UjE9H/" target="_blank" rel="noopener">
+                <a class="clip polaroid tilt-c" href="https://www.instagram.com/p/CJF9l0UjE9H/" target="_blank" rel="noopener">
                     <span class="clip-thumb">
                         <img src="/media/comedy/clip-CJF9l0UjE9H.jpg" width="640" height="360" loading="lazy"
                              alt="Firas Shamieh on stage with his arms out">
                     </span>
-                    <span class="clip-body">
+                    <span class="clip-caption">
                         <span class="clip-no">03</span>
-                        <span class="clip-title">Smoking Kills</span>
-                        <span class="clip-sub">Cigarette warning labels, questioned</span>
+                        <span class="clip-name">Smoking Kills</span>
+                        <span class="clip-cta">Watch ↗</span>
                     </span>
                 </a>
 
             </div>
-            <p class="clip-note">The clips are posted by <a href="https://www.instagram.com/awkwordcomedy/" target="_blank" rel="noopener">@awkwordcomedy</a>.</p>
+            <p class="small-note">Clips posted by <a href="https://www.instagram.com/awkwordcomedy/" target="_blank" rel="noopener">@awkwordcomedy</a>.</p>
         </section>
 
-        <section class="section" id="look">
-            <p class="label">02 — The look</p>
-            <div class="look-grid">
-                <img src="/media/comedy/stage-colour.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in a colourful shirt">
-                <img src="/media/comedy/stage-awlword.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside the awl.word sign">
-                <img src="/media/comedy/stage-navy.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage, hand raised">
-                <img src="/media/comedy/stage-blue.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on a blue-lit stage">
+        <section class="section" id="photos">
+            <p class="label">02 — Photos</p>
+            <div class="photo-wall">
+                <figure class="polaroid tilt-a">
+                    <img src="/media/comedy/stage-colour.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in a colourful shirt">
+                </figure>
+                <figure class="polaroid tilt-b">
+                    <img src="/media/comedy/stage-awlword.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside the awl.word sign">
+                </figure>
+                <figure class="polaroid tilt-c">
+                    <img src="/media/comedy/stage-navy.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage, hand raised">
+                </figure>
+                <figure class="polaroid tilt-d">
+                    <img src="/media/comedy/stage-blue.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on a blue-lit stage">
+                </figure>
             </div>
         </section>
 
         <section class="section" id="shows">
-            <p class="label">03 — The road so far</p>
+            <p class="label">03 — Shows</p>
             <ol class="show-list">
                 <li class="show-row">
                     <span class="show-date">Jan 2023</span>
@@ -116,15 +136,13 @@
                     </span>
                 </li>
             </ol>
-            <p class="clip-note">No dates on the calendar right now. <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram</a> gets them first.</p>
+            <p class="small-note">No dates on the calendar right now. <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram</a> gets them first.</p>
         </section>
 
-        <section class="section" id="follow">
-            <p class="label">04 — Follow</p>
-            <p class="comedy-follow">
-                <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">@firas.shamieh</a> on Instagram.
-            </p>
-            <p class="clip-note">For bookings: <a href="mailto:firas.shamieh@gmail.com">firas.shamieh@gmail.com</a></p>
+        <section class="section" id="instagram">
+            <p class="label">04 — Instagram</p>
+            <p class="instagram-big"><a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">@firas.shamieh</a></p>
+            <p class="small-note">New bits and any dates show up there first. For bookings: <a href="mailto:firas.shamieh@gmail.com">firas.shamieh@gmail.com</a></p>
         </section>
     </main>
 
