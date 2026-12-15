@@ -91,6 +91,8 @@ The production site runs on Hostinger web hosting.
 
 After a code change: `git pull`, then re-run `php artisan view:cache` (config and route caches as needed).
 
+**If a deploy adds or changes a route and the site still returns 404**: the route cache is stale. Run `php artisan route:clear` (and re-cache if you want), because a cached route list survives a deploy and Laravel will not see new routes until it is cleared.
+
 ## Structure
 
 ```
