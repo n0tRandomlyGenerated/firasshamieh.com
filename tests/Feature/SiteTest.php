@@ -43,4 +43,19 @@ class SiteTest extends TestCase
             ->assertSee('Turning Arabic speech into a cart')
             ->assertSee('Seven scorers');
     }
+
+    public function test_comedy_page_renders(): void
+    {
+        $this->get('/comedy')
+            ->assertOk()
+            ->assertSee('Smoking Kills')
+            ->assertSee('awkwordcomedy');
+    }
+
+    public function test_hub_links_to_comedy(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('/comedy');
+    }
 }

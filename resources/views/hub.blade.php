@@ -11,12 +11,12 @@
                 <span class="door-line">Backend systems, case studies and notes.</span>
                 <span class="status live">● Live</span>
             </a>
-            <div class="door soon">
+            <a class="door" href="/comedy">
                 <span class="door-no">02</span>
                 <span class="door-name">Comedy</span>
                 <span class="door-line">Stand-up sets, clips and dates.</span>
-                <span class="status archived">○ Soon</span>
-            </div>
+                <span class="status live">● Live</span>
+            </a>
             <div class="door soon">
                 <span class="door-no">03</span>
                 <span class="door-name">Stream</span>

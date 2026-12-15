@@ -775,3 +775,203 @@ a.door:hover .door-name { text-decoration: underline; text-decoration-thickness:
 }
 
 .case-back a:hover { color: var(--ink); }
+
+/* ============================================================
+   Comedy — After Hours
+   ============================================================ */
+
+body.night {
+  --paper: #0D0C0A;
+  --ink: #F1EBDD;
+  --muted: #8A8172;
+  --rule: #2A2620;
+  --accent: #E8A33D;
+  --live: #E8A33D;
+  --building: #E8A33D;
+  --retired: #6F6657;
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: dark;
+}
+
+/* ---------- hero ---------- */
+
+.comedy-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: center;
+  padding: clamp(40px, 7vw, 88px) 0 clamp(40px, 6vw, 76px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.comedy-hero::before {
+  content: "";
+  position: absolute;
+  left: -30vw;
+  right: -30vw;
+  top: -60px;
+  height: 640px;
+  background: radial-gradient(ellipse at 32% 0%, rgba(232, 163, 61, 0.16), transparent 62%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.comedy-hero > * { position: relative; z-index: 1; }
+
+.comedy-hero .label { margin-bottom: 22px; }
+.comedy-hero .hero-title { margin-bottom: 26px; }
+.comedy-hero .lede { margin-bottom: 28px; }
+
+.comedy-hero-photo { margin: 0; }
+.comedy-hero-photo img { display: block; width: 100%; height: auto; }
+
+/* ---------- clips ---------- */
+
+.clip-shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.4vw, 26px);
+}
+
+.clip {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.clip-thumb {
+  display: block;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #15130f;
+  border: 1px solid var(--rule);
+}
+
+.clip-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 0.84, 0.44, 1);
+}
+
+.clip:hover .clip-thumb img { transform: scale(1.035); }
+
+.clip-body { display: flex; flex-direction: column; gap: 4px; }
+
+.clip-no {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.clip-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.clip-sub { font-size: 13.5px; color: var(--muted); line-height: 1.4; }
+
+.clip-note {
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.clip-note a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+/* ---------- look ---------- */
+
+.look-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.6vw, 18px);
+}
+
+.look-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- shows ---------- */
+
+.show-list { list-style: none; margin: 0; padding: 0; }
+
+.show-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px 22px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.show-list .show-row:last-child { border-bottom: 1px solid var(--rule); }
+
+.show-date {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.show-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  display: block;
+  line-height: 1.15;
+}
+
+.show-note { font-size: 14px; color: var(--muted); }
+
+/* ---------- follow ---------- */
+
+.comedy-follow {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+}
+
+.comedy-follow a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 2px solid color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.comedy-follow a:hover { border-color: var(--accent); }
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 900px) {
+  .comedy-hero { grid-template-columns: 1fr; }
+  .comedy-hero-photo { max-width: 420px; }
+}
+
+@media (max-width: 760px) {
+  .clip-shelf { grid-template-columns: 1fr; gap: 34px; }
+  .clip-thumb { aspect-ratio: 4 / 5; }
+  .look-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .show-row { grid-template-columns: 1fr; }
+}

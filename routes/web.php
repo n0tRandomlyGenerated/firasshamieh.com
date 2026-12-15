@@ -4,6 +4,7 @@ use App\Http\Controllers\WorkController;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'hub')->name('home');
+Route::view('/comedy', 'comedy')->name('comedy');
 
 Route::prefix('dev')->name('dev.')->group(function () {
     Route::view('/', 'dev.home')->name('home');
