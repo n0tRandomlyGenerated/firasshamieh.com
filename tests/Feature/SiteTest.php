@@ -25,7 +25,7 @@ class SiteTest extends TestCase
 
     public function test_every_case_study_renders(): void
     {
-        foreach (['voice-ordering', 'awkword', '3annak', 'rook'] as $slug) {
+        foreach (['voice-ordering', 'awkword', '3annak', 'rook', 'whitebeard'] as $slug) {
             $this->get("/dev/work/{$slug}")->assertOk();
         }
     }

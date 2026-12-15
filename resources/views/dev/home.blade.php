@@ -78,6 +78,8 @@
                     title="WhiteBeard"
                     line="Nine years of newsroom CMS, video and live sports data: An-Nahar, An-Nahar TV, Eurosport Arabia."
                     years="2014 – 2023"
+                    href="/dev/work/whitebeard"
+                    arrow="→"
                 />
             </ol>
         </section>
