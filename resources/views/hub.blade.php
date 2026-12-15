@@ -12,7 +12,7 @@
             <a class="door door--dev" href="/dev">
                 <span class="door-no">01</span>
                 <span class="door-name">Dev</span>
-                <span class="door-line">Backend systems, case studies and notes.</span>
+                <span class="door-line">Software solutions, integrations, architecture, consultation.</span>
                 <span class="status live">● Live</span>
             </a>
             <a class="door door--comedian" href="/comedy">
