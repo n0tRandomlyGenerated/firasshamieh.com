@@ -24,9 +24,4 @@
             <p class="case-back"><a href="/dev">← Back to all work</a></p>
         </article>
     </main>
-
-    <footer class="site-footer">
-        <span>© 2026 Firas Shamieh</span>
-        <span>Built with Laravel</span>
-    </footer>
 </x-layouts.base>

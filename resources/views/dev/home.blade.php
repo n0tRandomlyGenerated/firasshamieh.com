@@ -117,11 +117,6 @@
         </section>
     </main>
 
-    <footer class="site-footer">
-        <span>© 2026 Firas Shamieh</span>
-        <span>Built with Laravel</span>
-    </footer>
-
     <script>
         const el = document.getElementById('uptime');
         if (el) {
