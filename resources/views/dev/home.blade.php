@@ -87,9 +87,9 @@
         <section class="section notes" id="notes">
             <p class="label">03 — Notes</p>
             <ol class="work-list">
-                <x-note-row title="Turning Arabic speech into a cart" year="2026" />
-                <x-note-row title="What a working agent harness looks like" year="2026" />
-                <x-note-row title="Realtime dispatch with Laravel Reverb" year="2026" />
+                <x-note-row title="Turning Arabic speech into a cart" year="2026" href="/dev/notes/turning-arabic-speech-into-a-cart" />
+                <x-note-row title="What a working agent harness looks like" year="2026" href="/dev/notes/what-a-working-agent-harness-looks-like" />
+                <x-note-row title="Realtime dispatch with Laravel Reverb" year="2026" href="/dev/notes/realtime-dispatch-with-laravel-reverb" />
             </ol>
         </section>
 

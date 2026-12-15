@@ -58,4 +58,20 @@ class SiteTest extends TestCase
             ->assertOk()
             ->assertSee('/comedy');
     }
+
+    public function test_every_note_renders(): void
+    {
+        foreach ([
+            'turning-arabic-speech-into-a-cart',
+            'what-a-working-agent-harness-looks-like',
+            'realtime-dispatch-with-laravel-reverb',
+        ] as $slug) {
+            $this->get("/dev/notes/{$slug}")->assertOk();
+        }
+    }
+
+    public function test_unknown_note_returns_404(): void
+    {
+        $this->get('/dev/notes/does-not-exist')->assertNotFound();
+    }
 }
