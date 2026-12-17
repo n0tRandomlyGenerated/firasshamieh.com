@@ -100,7 +100,7 @@
     "src": "node_modules/@fontsource/anton/files/anton-vietnamese-400-normal.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Du3oAotn.css",
+    "file": "assets/app-a6fIgpTM.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -142,6 +142,24 @@
       "assets/anton-latin-ext-400-normal-BMODBQc6.woff",
       "assets/anton-latin-400-normal-Byf51wtH.woff2",
       "assets/anton-latin-400-normal-AUNGEG_V.woff"
+    ]
+  },
+  "resources/js/home-scene.js": {
+    "file": "assets/home-scene-DsYF0WLL.js",
+    "name": "home-scene",
+    "src": "resources/js/home-scene.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/home.js": {
+    "file": "assets/home-DW6VqGEy.js",
+    "name": "home",
+    "src": "resources/js/home.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/home-scene.js"
+    ],
+    "css": [
+      "assets/home-DrEJiMJ2.css"
     ]
   }
 }
