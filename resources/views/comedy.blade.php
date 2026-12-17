@@ -1,170 +1,115 @@
 <x-layouts.base
-    title="Comedy — Firas Shamieh"
-    description="Firas Shamieh performs stand-up in Beirut."
-    theme="poster"
+    title="Comedy | Firas Shamieh"
+    description="Firas Shamieh performs stand-up in Beirut. Watch clips, see photos and show posters, or book a set."
+    section="comedy"
+    active="comedy"
 >
-    <x-status-bar left="Firas Shamieh · Stand-up" state="Between gigs" right="Beirut" />
-
-    <header class="site-header">
-        <a class="wordmark" href="/">Firas Shamieh</a>
-        <nav class="nav">
-            <a href="#clips">Clips</a>
-            <a href="#photos">Photos</a>
-            <a href="#shows">Shows</a>
-            <a href="#instagram">Instagram</a>
-        </nav>
-    </header>
-
-    <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-            <div class="ticker-group">
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-            </div>
-            <div class="ticker-group">
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-                <span>Firas Shamieh · Stand-up · Beirut ·</span>
-            </div>
-        </div>
-    </div>
-
-    <main>
-        <section class="comedy-hero">
+    <main id="main-content">
+        <section class="comedy-hero" aria-labelledby="comedy-title">
+            <div class="comedy-scene"><x-signal-scene mode="comedy" /></div>
             <div class="comedy-hero-copy">
-                <p class="label">02 — Comedy</p>
-                <h1 class="poster-title">I tell<br /><span>jokes.</span></h1>
-                <p class="lede">One-liners, conditionals, callbacks, abstractions and laughter loops.</p>
-                <div class="hero-meta">
-                    <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram ↗</a>
-                    <a href="mailto:comedy@firasshamieh.com">Email</a>
+                <p class="section-code">02 / Stand-up comedy</p>
+                <h1 id="comedy-title">I tell<br><span>jokes.</span></h1>
+                <p>One-liners, conditionals, callbacks, abstractions and laughter loops.</p>
+                <div class="hero-actions">
+                    <a class="button button-comedy" href="#clips">Watch the clips <span aria-hidden="true">↓</span></a>
+                    <a class="text-link" href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">@firas.shamieh <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-
-            <figure class="polaroid hero-polaroid">
-                <img src="/media/comedy/hero-bw.webp" width="1080" height="1350"
-                     alt="Firas Shamieh on stage at a microphone, black and white">
-                <figcaption>Riwaq, Beirut · February 2024</figcaption>
+            <figure class="comedy-portrait">
+                <img src="/media/comedy/hero-bw.webp" width="1080" height="1350" alt="Firas Shamieh on stage at a microphone, black and white">
+                <figcaption><span>Riwaq, Beirut</span><span>February 2024</span></figcaption>
             </figure>
+            <div class="comedy-on-air" aria-hidden="true"><i></i> ON STAGE / BEIRUT</div>
         </section>
 
-        <section class="section" id="clips">
-            <p class="label">01 — Clips</p>
-            <div class="clip-shelf">
+        <section class="comedy-section clips-section" id="clips" aria-labelledby="clips-title">
+            <div class="section-heading section-heading-dark" data-reveal>
+                <p class="section-code">02.1 / Clips</p>
+                <h2 id="clips-title">Three bits.<br>Play them loud.</h2>
+                <p>Recorded on stage and posted by <a href="https://www.instagram.com/awkwordcomedy/" target="_blank" rel="noopener">@awkwordcomedy</a>.</p>
+            </div>
+            <ol class="clip-grid">
+                <li data-reveal>
+                    <a href="https://www.instagram.com/p/DMsh1LfoT8S/" target="_blank" rel="noopener" aria-label="Watch Dinosaurs on Instagram">
+                        <figure class="clip-frame">
+                            <img src="/media/comedy/clip-DMsh1LfoT8S.jpg" width="480" height="853" loading="lazy" alt="Firas Shamieh on stage at a microphone">
+                            <span class="clip-play" aria-hidden="true">▶</span>
+                            <span class="clip-number">CLIP 01</span>
+                        </figure>
+                        <div class="clip-caption"><div><strong lang="ar">دينصورات</strong><span>Dinosaurs</span></div><i aria-hidden="true">↗</i></div>
+                    </a>
+                </li>
+                <li data-reveal>
+                    <a href="https://www.instagram.com/p/DKhfunJi_uh/" target="_blank" rel="noopener" aria-label="Watch Stubborn people on Instagram">
+                        <figure class="clip-frame">
+                            <img src="/media/comedy/clip-DKhfunJi_uh.jpg" width="480" height="853" loading="lazy" alt="Firas Shamieh on stage, mid-story">
+                            <span class="clip-play" aria-hidden="true">▶</span>
+                            <span class="clip-number">CLIP 02</span>
+                        </figure>
+                        <div class="clip-caption"><div><strong lang="ar">شعب عنيد</strong><span>Stubborn people</span></div><i aria-hidden="true">↗</i></div>
+                    </a>
+                </li>
+                <li data-reveal>
+                    <a href="https://www.instagram.com/p/CJF9l0UjE9H/" target="_blank" rel="noopener" aria-label="Watch Smoking Kills on Instagram">
+                        <figure class="clip-frame">
+                            <img src="/media/comedy/clip-CJF9l0UjE9H.jpg" width="640" height="360" loading="lazy" alt="Firas Shamieh on stage with his arms out">
+                            <span class="clip-play" aria-hidden="true">▶</span>
+                            <span class="clip-number">CLIP 03</span>
+                        </figure>
+                        <div class="clip-caption"><div><strong>Smoking Kills</strong><span>Cigarette warning labels, questioned</span></div><i aria-hidden="true">↗</i></div>
+                    </a>
+                </li>
+            </ol>
+        </section>
 
-                <a class="clip polaroid tilt-a" href="https://www.instagram.com/p/DMsh1LfoT8S/" target="_blank" rel="noopener">
-                    <span class="clip-thumb">
-                        <img src="/media/comedy/clip-DMsh1LfoT8S.jpg" width="480" height="853" loading="lazy"
-                             alt="Firas Shamieh on stage at a microphone">
-                    </span>
-                    <span class="clip-caption">
-                        <span class="clip-no">01</span>
-                        <span class="clip-cta">Watch ↗</span>
-                    </span>
-                </a>
-
-                <a class="clip polaroid tilt-b" href="https://www.instagram.com/p/DKhfunJi_uh/" target="_blank" rel="noopener">
-                    <span class="clip-thumb">
-                        <img src="/media/comedy/clip-DKhfunJi_uh.jpg" width="480" height="853" loading="lazy"
-                             alt="Firas Shamieh on stage, mid-story">
-                    </span>
-                    <span class="clip-caption">
-                        <span class="clip-no">02</span>
-                        <span class="clip-cta">Watch ↗</span>
-                    </span>
-                </a>
-
-                <a class="clip polaroid tilt-c" href="https://www.instagram.com/p/CJF9l0UjE9H/" target="_blank" rel="noopener">
-                    <span class="clip-thumb">
-                        <img src="/media/comedy/clip-CJF9l0UjE9H.jpg" width="640" height="360" loading="lazy"
-                             alt="Firas Shamieh on stage with his arms out">
-                    </span>
-                    <span class="clip-caption">
-                        <span class="clip-no">03</span>
-                        <span class="clip-cta">Watch ↗</span>
-                    </span>
-                </a>
-
+        <section class="comedy-section photos-section" id="photos" aria-labelledby="photos-title">
+            <div class="section-heading section-heading-dark" data-reveal>
+                <p class="section-code">02.2 / The room</p>
+                <h2 id="photos-title">A mic. A light.<br>No undo.</h2>
+                <p>Dubai and Abu Dhabi, January 2023.</p>
+            </div>
+            <div class="stage-grid">
+                <figure class="stage-photo stage-photo-wide" data-reveal><img src="/media/comedy/stage-colour.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in a colourful shirt"><figcaption>01 / In colour</figcaption></figure>
+                <figure class="stage-photo" data-reveal><img src="/media/comedy/stage-awlword.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside the awl.word sign"><figcaption>02 / awl.word</figcaption></figure>
+                <figure class="stage-photo" data-reveal><img src="/media/comedy/stage-navy.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage, hand raised"><figcaption>03 / Mid-bit</figcaption></figure>
+                <figure class="stage-photo stage-photo-tall" data-reveal><img src="/media/comedy/stage-dubai-easel.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside a sign on an easel"><figcaption>04 / Dubai</figcaption></figure>
+                <figure class="stage-photo stage-photo-wide" data-reveal><img src="/media/comedy/stage-dubai-room.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage with the audience in the foreground"><figcaption>05 / The room</figcaption></figure>
+                <figure class="stage-photo" data-reveal><img src="/media/comedy/stage-blue.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on a blue-lit stage"><figcaption>06 / Blue light</figcaption></figure>
             </div>
         </section>
 
-        <section class="section" id="photos">
-            <p class="label">02 — Photos</p>
-            <p class="photo-group">Dubai and Abu Dhabi, January 2023</p>
-            <div class="photo-wall">
-                <figure class="polaroid tilt-a">
-                    <img src="/media/comedy/stage-colour.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in a colourful shirt">
-                </figure>
-                <figure class="polaroid tilt-b">
-                    <img src="/media/comedy/stage-awlword.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside the awl.word sign">
-                </figure>
-                <figure class="polaroid tilt-c">
-                    <img src="/media/comedy/stage-navy.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage, hand raised">
-                </figure>
-                <figure class="polaroid tilt-d">
-                    <img src="/media/comedy/stage-dubai-easel.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage beside a sign on an easel">
-                </figure>
-                <figure class="polaroid tilt-a">
-                    <img src="/media/comedy/stage-dubai-room.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage with the audience in the foreground">
-                </figure>
-                <figure class="polaroid tilt-b">
-                    <img src="/media/comedy/stage-blue.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on a blue-lit stage">
-                </figure>
+        <section class="shows-section" id="shows" aria-labelledby="shows-title">
+            <div class="section-heading" data-reveal>
+                <p class="section-code">02.3 / Poster wall</p>
+                <h2 id="shows-title">The road<br>so far.</h2>
+                <p>No dates on the calendar right now. <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram gets them first.</a></p>
             </div>
+            <ol class="poster-grid">
+                <li data-reveal>
+                    <figure><img src="/media/comedy/poster-tawo-minshouf.webp" width="760" height="934" loading="lazy" alt="Poster for Ta3o w Minshoof at Riwaq, Beirut"></figure>
+                    <div class="poster-meta"><span>FEB 2024</span><h3>Ta3o w Minshoof</h3><p>Riwaq, Beirut. 7 February, hosted by Omar Layza.</p></div>
+                </li>
+                <li data-reveal>
+                    <figure><img src="/media/comedy/stage-dubai-room.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in Dubai"></figure>
+                    <div class="poster-meta"><span>JAN 2023</span><h3>Dubai / Abu Dhabi</h3><p>5 days, 6 shows. Full houses, big laughs.</p></div>
+                </li>
+                <li data-reveal>
+                    <figure><img src="/media/comedy/poster-four-years.webp" width="900" height="1125" loading="lazy" alt="Poster for four years of awal.word"></figure>
+                    <div class="poster-meta"><span>FEB 2022</span><h3>Four years of awal.word</h3><p>Four nights of stand-up comedy, 21 to 24 February.</p></div>
+                </li>
+                <li data-reveal>
+                    <figure><img src="/media/comedy/poster-standup-live.jpg" width="900" height="1125" loading="lazy" alt="Poster for Stand-Up Comedy LIVE at Yardbird"></figure>
+                    <div class="poster-meta"><span>OCT 2020</span><h3>Stand-Up Comedy LIVE</h3><p>Yardbird, Beirut. Monday 12 October.</p></div>
+                </li>
+            </ol>
         </section>
 
-        <section class="section" id="shows">
-            <p class="label">03 — Shows</p>
-            <ul class="poster-wall">
-                <li class="poster-card">
-                    <figure class="poster-card__frame">
-                        <img src="/media/comedy/poster-tawo-minshouf.webp" width="760" height="934" loading="lazy" alt="Poster for Ta3o w Minshoof at Riwaq, Beirut">
-                    </figure>
-                    <div class="poster-card__meta">
-                        <span class="show-date">Feb 2024</span>
-                        <span class="show-title">Ta3o w Minshoof</span>
-                        <span class="show-note">Riwaq, Beirut. 7 February, hosted by Omar Layza.</span>
-                    </div>
-                </li>
-                <li class="poster-card">
-                    <figure class="poster-card__frame">
-                        <img src="/media/comedy/stage-dubai-room.webp" width="900" height="1125" loading="lazy" alt="Firas Shamieh on stage in Dubai">
-                    </figure>
-                    <div class="poster-card__meta">
-                        <span class="show-date">Jan 2023</span>
-                        <span class="show-title">Dubai / Abu Dhabi</span>
-                        <span class="show-note">5 days, 6 shows. Full houses, big laughs.</span>
-                    </div>
-                </li>
-                <li class="poster-card">
-                    <figure class="poster-card__frame">
-                        <img src="/media/comedy/poster-four-years.webp" width="900" height="1125" loading="lazy" alt="Poster for four years of awal.word">
-                    </figure>
-                    <div class="poster-card__meta">
-                        <span class="show-date">Feb 2022</span>
-                        <span class="show-title">Four years of awal.word</span>
-                        <span class="show-note">Four nights of stand-up comedy, 21 to 24 February.</span>
-                    </div>
-                </li>
-                <li class="poster-card">
-                    <figure class="poster-card__frame">
-                        <img src="/media/comedy/poster-standup-live.jpg" width="900" height="1125" loading="lazy" alt="Poster for Stand-Up Comedy LIVE at Yardbird">
-                    </figure>
-                    <div class="poster-card__meta">
-                        <span class="show-date">Oct 2020</span>
-                        <span class="show-title">Stand-Up Comedy LIVE</span>
-                        <span class="show-note">Yardbird, Beirut. Monday 12 October.</span>
-                    </div>
-                </li>
-            </ul>
-            <p class="small-note">No dates on the calendar right now. <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram</a> gets them first.</p>
-        </section>
-
-        <section class="section" id="instagram">
-            <p class="label">04 — Instagram</p>
-            <p class="instagram-big"><a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">@firas.shamieh</a></p>
-            <p class="small-note">New bits and any dates show up there first. For bookings: <a href="mailto:comedy@firasshamieh.com">comedy@firasshamieh.com</a></p>
+        <section class="booking-section" id="bookings" aria-labelledby="booking-title">
+            <p class="section-code">02.4 / Bookings</p>
+            <h2 id="booking-title">Put me<br>on stage.</h2>
+            <a href="mailto:comedy@firasshamieh.com">comedy@firasshamieh.com <span aria-hidden="true">↗</span></a>
+            <p>New bits and dates appear on <a href="https://www.instagram.com/firas.shamieh/" target="_blank" rel="noopener">Instagram</a> first.</p>
         </section>
     </main>
 </x-layouts.base>

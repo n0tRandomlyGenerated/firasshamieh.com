@@ -32,7 +32,7 @@ class SiteTest extends TestCase
 
     public function test_unknown_case_study_returns_404(): void
     {
-        $this->get('/dev/work/does-not-exist')->assertNotFound();
+        $this->get('/dev/work/does-not-exist')->assertNotFound()->assertSee('Signal');
         $this->get('/dev/work/UPPERCASE')->assertNotFound();
     }
 
@@ -73,5 +73,30 @@ class SiteTest extends TestCase
     public function test_unknown_note_returns_404(): void
     {
         $this->get('/dev/notes/does-not-exist')->assertNotFound();
+    }
+
+    public function test_catalogue_renders(): void
+    {
+        $this->get('/dev/proto/catalogue')
+            ->assertOk()
+            ->assertSee('Full catalogue')
+            ->assertSee('ChessVision')
+            ->assertSee('SendNoobs')
+            ->assertSee('GIA Practice');
+    }
+
+    public function test_3annak_is_described_as_in_development(): void
+    {
+        $this->get('/dev/proto/catalogue')
+            ->assertOk()
+            ->assertSee('3annak is pre-launch and in development')
+            ->assertDontSee('3annak is live');
+    }
+
+    public function test_public_pages_do_not_use_em_dashes(): void
+    {
+        foreach (['/', '/dev', '/comedy', '/dev/proto/catalogue', '/dev/work/awkword', '/dev/notes/turning-arabic-speech-into-a-cart'] as $route) {
+            $this->get($route)->assertOk()->assertDontSee('—');
+        }
     }
 }

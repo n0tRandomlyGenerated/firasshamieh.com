@@ -1,6 +1,6 @@
 ---
 title: An agent harness built around context
-kicker: Work — Rook
+kicker: Work / Rook
 lede: An AI assistant with a job. Keep a machine running, remember what happened between sessions, and not be trusted with anything it cannot verify.
 role: Personal project
 stack: Agents · Context engineering · Permission boundaries

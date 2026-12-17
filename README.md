@@ -2,26 +2,30 @@
 
 The personal site of [Firas Shamieh](https://firasshamieh.com), software engineer in Beirut.
 
-A developer reference: case studies on the systems I have built, written as much for other engineers as for anyone who wants to know how I work.
+The site uses the **Signal / Noise** design system: one identity across software and stand-up, with a recurring procedural WebGL sculpture, shared navigation, hard-edged editorial grids, and distinct channel colors.
 
-Built with **Laravel 12** and Blade. No CSS framework, no JavaScript framework, self-hosted fonts.
+Built with **Laravel 12**, Blade, Vite and Three.js. No CSS or JavaScript framework. Fonts and all visual assets are self-hosted.
 
 ## What is in it
 
-- `/` — the hub: three doors (Dev today, Comedy and Stream later)
-- `/dev` — the developer reference: selected work, notes, about, contact
-- `/dev/work/{slug}` — case studies, one Markdown file each in `resources/content/work/`
+- `/` — the three-channel home: Dev, Comedy and the Batman signal
+- `/dev` — selected work, notes, about and contact
+- `/dev/work/{slug}` — five Markdown case studies
+- `/dev/notes/{slug}` — three Markdown engineering notes
+- `/comedy` — clips, performance photography, show posters and bookings
+- `/dev/proto/catalogue` — the complete catalogue of products and experiments
 
-Live case studies: [voice ordering](https://firasshamieh.com/dev/work/voice-ordering), Awkword, 3annak, Rook.
+Awkword is the live product. 3annak is pre-launch and always described as in development.
 
 ## Stack
 
 | | |
 |---|---|
 | Backend | PHP 8.4+, Laravel 12, Blade components |
-| Front end | Hand-written CSS, Vite, self-hosted variable fonts (Newsreader, Inter, JetBrains Mono) |
-| Data | Markdown files for content, no database needed |
-| Tests | Pest (Laravel's defaults; tests for the content parser and routes) |
+| Front end | Hand-written CSS, vanilla JavaScript, Vite, dynamically imported Three.js |
+| Type | Self-hosted Bricolage Grotesque, Figtree and JetBrains Mono, all SIL OFL |
+| Data | Markdown articles plus `resources/content/site.php` for shared indexes |
+| Tests | Laravel feature tests for routes, content and public copy rules |
 
 The built assets in `public/build` are committed so that shared hosting does not need Node to serve the site.
 
@@ -58,7 +62,7 @@ period: 2026
 Markdown body. Headings, code blocks, tables and raw HTML all work.
 ```
 
-Then link the slug from `resources/views/dev/home.blade.php` with `<x-work-row ... href="/dev/work/<slug>" />`.
+Then add its shared index entry to `resources/content/site.php` so it appears in the work index and article navigation.
 
 ## Deploying to Hostinger
 
@@ -96,13 +100,16 @@ After a code change: `git pull`, then re-run `php artisan view:cache` (config an
 ## Structure
 
 ```
-app/Http/Controllers/WorkController.php   reads Markdown case studies
-resources/content/work/*.md               case studies
-resources/views/components/               Blade components (layout, status bar, work row...)
-resources/views/dev/                      the dev section
-resources/css/app.css                     the whole design system
-resources/js/app.js                       font imports only
-routes/web.php                            /, /dev, /dev/work/{slug}
+app/Http/Controllers/                     Markdown article controllers
+resources/content/site.php               shared project, note and experiment indexes
+resources/content/work/*.md              case studies
+resources/content/notes/*.md             engineering notes
+resources/views/components/              layout, navigation, scene and index components
+resources/views/dev/                     Dev, articles and full catalogue
+resources/css/app.css                    the complete Signal / Noise design system
+resources/js/app.js                      navigation, reveals, contents and scene loading
+resources/js/signal-scene.js             procedural Three.js ribbon sculpture
+routes/web.php                           all public routes
 ```
 
 ## Licence

@@ -1,6 +1,6 @@
 ---
 title: A live events platform, run alone
-kicker: Work — Awkword
+kicker: Work / Awkword
 lede: The home of the stand-up comedy scene. 740+ events across 108 venues in 61 cities and 21 countries, 65 comedians, and around 9,000 active users a week. Built and run by one engineer.
 role: Founder, builder, operator
 stack: Laravel · Filament · Livewire · Skiptick API

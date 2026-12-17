@@ -1,6 +1,6 @@
 ---
 title: Nine years in the newsroom
-kicker: Work — WhiteBeard
+kicker: Work / WhiteBeard
 lede: WhiteBeard builds the newsroom platform behind publications like An-Nahar and L'Orient-Le Jour. For nine years I helped keep that platform publishing every day, and built one of its video products from nothing to production.
 role: Senior Software Engineer (2019–2023) · Senior Software Developer (2014–2019)
 stack: PHP · WhiteBeard News Suite · MySQL · JavaScript

@@ -1,6 +1,6 @@
 ---
 title: A quick-commerce platform, from schema to two mobile clients
-kicker: Work — 3annak
+kicker: Work / 3annak
 lede: Customers order, merchants confirm, drivers accept and deliver, with live tracking and chat. One engineer, three admin panels, two Flutter clients and 30,000 lines of PHP.
 role: Sole engineer
 stack: PHP 8.4 · Laravel 12 · PostgreSQL · Redis · Reverb · Flutter

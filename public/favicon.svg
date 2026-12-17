@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#16150F"/>
-  <text x="32" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F7F4EE" text-anchor="middle">F</text>
+  <rect width="64" height="64" fill="#121310"/>
+  <g fill="#d8f36a" transform="translate(12 10)">
+    <rect x="0" y="16" width="6" height="28"/>
+    <rect x="11" y="0" width="6" height="44"/>
+    <rect x="22" y="9" width="6" height="35"/>
+    <rect x="33" y="22" width="6" height="22"/>
+  </g>
 </svg>

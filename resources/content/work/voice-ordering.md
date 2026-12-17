@@ -1,6 +1,6 @@
 ---
 title: Turning Arabic speech into a cart
-kicker: Work — Voice ordering
+kicker: Work / Voice ordering
 lede: A customer says a grocery list in Arabic, English, or the Arabizi people actually type. The system turns it into a cart. The hard part is not transcription. It is deciding what "كندرين" means.
 role: Sole engineer
 stack: PHP 8.4 · Laravel 12 · Whisper · LLM structured output

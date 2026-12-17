@@ -23,11 +23,11 @@ A voice-ordering feature starts with that mess. The pipeline is the easy part.
 
 Five steps, and the model touches two of them.
 
-1. **Record** — audio from the phone, up to thirty seconds.
-2. **Transcribe** — Whisper turns it into text. Still one of the three scripts.
-3. **Extract** — an LLM with a JSON schema returns structured items.
-4. **Match** — seven deterministic scorers rank products from the catalogue.
-5. **Confirm** — the customer sees what matched, fixes anything, and adds to cart.
+1. **Record**: audio from the phone, up to thirty seconds.
+2. **Transcribe**: Whisper turns it into text. Still one of the three scripts.
+3. **Extract**: an LLM with a JSON schema returns structured items.
+4. **Match**: seven deterministic scorers rank products from the catalogue.
+5. **Confirm**: the customer sees what matched, fixes anything, and adds to cart.
 
 I go into the architecture on the [voice ordering case study](/dev/work/voice-ordering). This note is about the two unglamorous parts: the schema and the scorer.
 
