@@ -1,4 +1,25 @@
 {
+  "_index-BDuayCbY.css": {
+    "file": "assets/index-BDuayCbY.css",
+    "src": "_index-BDuayCbY.css"
+  },
+  "_index-YldEKXPQ.js": {
+    "file": "assets/index-YldEKXPQ.js",
+    "name": "index",
+    "css": [
+      "assets/index-BDuayCbY.css"
+    ],
+    "assets": [
+      "assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2",
+      "assets/figtree-latin-wght-normal-D_ZTVpCC.woff2",
+      "assets/jetbrains-mono-cyrillic-ext-wght-normal-EocZY2iu.woff2",
+      "assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+      "assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+      "assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
+      "assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+      "assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ]
+  },
   "node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-wght-normal.woff2": {
     "file": "assets/bricolage-grotesque-latin-ext-wght-normal-BzvOKk0a.woff2",
     "src": "node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-wght-normal.woff2"
@@ -43,6 +64,30 @@
     "file": "assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
     "src": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-vietnamese-wght-normal.woff2"
   },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-italic.woff2": {
+    "file": "assets/newsreader-latin-ext-wght-italic-DFS986qL.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-normal.woff2": {
+    "file": "assets/newsreader-latin-ext-wght-normal-C-3rgBeH.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2": {
+    "file": "assets/newsreader-latin-wght-italic-Bxi8ein9.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2": {
+    "file": "assets/newsreader-latin-wght-normal-CCVVNp6i.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-vietnamese-wght-italic.woff2": {
+    "file": "assets/newsreader-vietnamese-wght-italic-xAqemagA.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-vietnamese-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/newsreader/files/newsreader-vietnamese-wght-normal.woff2": {
+    "file": "assets/newsreader-vietnamese-wght-normal-Czsa-EzN.woff2",
+    "src": "node_modules/@fontsource-variable/newsreader/files/newsreader-vietnamese-wght-normal.woff2"
+  },
   "resources/css/app.css": {
     "file": "assets/app-DlE3D-1A.css",
     "src": "resources/css/app.css",
@@ -52,30 +97,63 @@
       "app.css"
     ]
   },
+  "resources/css/home-minimal.css": {
+    "file": "assets/home-minimal-CUjRXKrc.css",
+    "src": "resources/css/home-minimal.css",
+    "isEntry": true,
+    "name": "home-minimal",
+    "names": [
+      "home-minimal.css"
+    ]
+  },
   "resources/js/app.js": {
-    "file": "assets/app-CrT1ObJV.js",
+    "file": "assets/app-B-TAAZ7U.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
+    "imports": [
+      "_index-YldEKXPQ.js"
+    ],
     "dynamicImports": [
       "resources/js/signal-scene.js"
     ],
     "css": [
-      "assets/app-BVNj4wUI.css"
+      "assets/app-BHVzWPij.css"
     ],
     "assets": [
       "assets/bricolage-grotesque-vietnamese-wght-normal-CP_kUC2S.woff2",
       "assets/bricolage-grotesque-latin-ext-wght-normal-BzvOKk0a.woff2",
-      "assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2",
-      "assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2",
-      "assets/figtree-latin-wght-normal-D_ZTVpCC.woff2",
-      "assets/jetbrains-mono-cyrillic-ext-wght-normal-EocZY2iu.woff2",
-      "assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
-      "assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
-      "assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
-      "assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
-      "assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+      "assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2"
     ]
+  },
+  "resources/js/home-minimal.js": {
+    "file": "assets/home-minimal-CnCNEMzj.js",
+    "name": "home-minimal",
+    "src": "resources/js/home-minimal.js",
+    "isEntry": true,
+    "imports": [
+      "_index-YldEKXPQ.js"
+    ],
+    "dynamicImports": [
+      "resources/js/home-topography.js"
+    ],
+    "css": [
+      "assets/home-minimal-CMYVSG6L.css"
+    ],
+    "assets": [
+      "assets/newsreader-vietnamese-wght-normal-Czsa-EzN.woff2",
+      "assets/newsreader-latin-ext-wght-normal-C-3rgBeH.woff2",
+      "assets/newsreader-latin-wght-normal-CCVVNp6i.woff2",
+      "assets/newsreader-vietnamese-wght-italic-xAqemagA.woff2",
+      "assets/newsreader-latin-ext-wght-italic-DFS986qL.woff2",
+      "assets/newsreader-latin-wght-italic-Bxi8ein9.woff2"
+    ]
+  },
+  "resources/js/home-topography.js": {
+    "file": "assets/home-topography-UMwLTiBq.js",
+    "name": "home-topography",
+    "src": "resources/js/home-topography.js",
+    "isDynamicEntry": true
   },
   "resources/js/signal-scene.js": {
     "file": "assets/signal-scene-B2Z63633.js",
